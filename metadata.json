@@ -1,0 +1,6 @@
+{
+  "name": "TokFlow",
+  "description": "Interactive vertical video feed app with AI recommendations and creator tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
